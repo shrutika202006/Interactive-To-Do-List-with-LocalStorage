@@ -24,3 +24,7 @@ The app stores the `tasks` array as JSON in browser localStorage using `JSON.str
 - `index.html` — page structure and form
 - `style.css` — responsive design
 - `app.js` — task state, DOM rendering, events and localStorage
+
+
+tools technology
+ vs code 
